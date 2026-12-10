@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xiumi-typesetter": {
+      "command": "/path/to/venv/bin/xiumi-mcp",
+      "args": ["--workspace", "/path/to/my-article"]
+    }
+  }
+}

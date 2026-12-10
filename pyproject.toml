@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiumi-typesetter"
+version = "0.2.2"
+description = "秀米排版机：本地公众号排版工作台与 AI 模板排版 Skill"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "LicenseRef-Xiumi-Source-Visible-1.0"}
+authors = [{name = "runzhengzhen"}]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.optional-dependencies]
+images = ["Pillow>=10,<14", "numpy>=1.24,<3"]
+
+[project.scripts]
+xiumi = "xiumi_typesetter.cli:main"
+xiumi-mcp = "xiumi_typesetter.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/runzhengzhen/xiumi-typesetter"
+Issues = "https://github.com/runzhengzhen/xiumi-typesetter/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "LICENSES/*.txt", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.package-data]
+xiumi_typesetter = ["web/*", "themes/*.json", "skill/SKILL.md", "skill/references/*.md"]

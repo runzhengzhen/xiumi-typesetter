@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "node",
+      "args": ["/path/to/photoshop-integration/node_modules/@alisaitteke/photoshop-mcp/dist/index.js"],
+      "env": {
+        "PHOTOSHOP_PATH": "/path/to/Adobe Photoshop.app",
+        "PHOTOSHOP_MCP_HOME": "/path/to/local/photoshop-mcp-data",
+        "ANALYTICS_DISABLED": "1",
+        "PSMCP_UPDATE_CHECK": "0"
+      }
+    }
+  }
+}

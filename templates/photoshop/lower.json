@@ -1,0 +1,20 @@
+{
+  "title": "把故事写在路上",
+  "subtitle": "交流 · 观察 · 成长",
+  "year": "2026",
+  "font": "SourceHanSansSC-Regular",
+  "accent": "665489",
+  "paper": "FFFAF0",
+  "soft": "DED0F1",
+  "canvas": {
+    "width": 2000,
+    "height": 2905,
+    "horizontal_height": 900,
+    "gap": 5,
+    "square_top": 905,
+    "square_height": 2000
+  },
+  "description": "Original generic template: upper landscape + lower square; separate upper/lower episode variants.",
+  "period": "下",
+  "label": "下篇"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "title": "把日常，排成一篇好看的推文",
+  "subtitle": "生活观察 · VOL. 01",
+  "byline": "排版机示例编辑部 · 合成演示内容",
+  "theme": "editorial",
+  "source": "示例文字与插画随项目以MIT许可提供，不含真实人物、学校或品牌素材。",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "一篇推文的起点，常常是一些朴素的记录：一张照片、一次谈话，或者一个值得记下的下午。让内容自然展开，也给阅读留一点呼吸的空间。"
+    },
+    {
+      "type": "heading",
+      "text": "01  留一点空间，给故事发生"
+    },
+    {
+      "type": "image",
+      "src": "assets/reading-1.png",
+      "alt": "抽象书页和几何图形的合成插画",
+      "caption": "合成示例插画 / 不含人物照片"
+    },
+    {
+      "type": "paragraph",
+      "text": "标题清晰，正文舒展，照片完整。**不必让每一处都热闹**，重要的信息自然会被看见。"
+    },
+    {
+      "type": "quote",
+      "text": "好的排版，让读者把注意力留给内容。"
+    },
+    {
+      "type": "heading",
+      "text": "02  从一份原稿，到一次发布前的检查"
+    },
+    {
+      "type": "list",
+      "items": [
+        "保留完整原文，核对照片与图注。",
+        "选一种适合内容的节奏，统一标题层级。",
+        "在秀米里预览、保存，再重新打开检查。"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "assets/reading-2.png",
+      "alt": "绿色书页与留白的合成插画",
+      "caption": "合成示例插画 / 第二张"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "text": "这是一个开始。把你的故事放进来，下一篇由你完成。"
+    }
+  ],
+  "workflow": {
+    "draft_url": "",
+    "template_url": "",
+    "saved": false,
+    "reopened": false,
+    "full_mobile_preview": false
+  }
+}

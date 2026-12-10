@@ -1,0 +1,56 @@
+Xiumi Typesetter Source-Visible License 1.0
+SPDX-License-Identifier: LicenseRef-Xiumi-Source-Visible-1.0
+
+Copyright (c) 2026 runzhengzhen and contributors.
+All rights reserved except as expressly provided below.
+
+1. Scope and permission to inspect
+
+Beginning with version 0.2.1, this license governs the original project code,
+documentation and other materials supplied under this license (the
+"Materials"), subject to the exceptions in section 4. You may view the
+Materials and retain a copy solely for private inspection of the source.
+Public visibility does not make the Materials open-source software.
+
+2. Uses requiring separate permission
+
+Except for section 1, applicable law, rights already granted under an earlier
+license, or section 4, no permission is granted to run, modify, reproduce,
+redistribute, sublicense, sell, incorporate into another product, or provide
+the Materials as a hosted or other service, for either commercial or
+noncommercial purposes. Obtain separate written permission from
+runzhengzhen before doing so. No patent, trademark, font, image, or third-party
+content rights are granted by this license.
+
+3. Hosting-platform rights
+
+Nothing in this license restricts rights granted under applicable hosting
+platform terms, including GitHub's rights to display a public repository and
+users' rights to view and fork it through GitHub. Those platform rights do
+not themselves grant a license for other uses of the Materials.
+
+4. Earlier versions and separately licensed materials
+
+This license does not revoke or restrict rights granted under MIT or any
+other earlier license. Releases through version 0.2.0 remain under the
+licenses supplied with those releases. Separately identified MIT materials,
+including the legacy examples, Photoshop template assets and optional image
+modules listed in THIRD_PARTY_NOTICES.md, retain their own licenses. The
+applicable notices and license texts are preserved in THIRD_PARTY_NOTICES.md
+and LICENSES/MIT-Legacy.txt. This license does not override those permissions.
+
+5. Notices
+
+Retain this license and applicable copyright and third-party notices in
+copies permitted under this license. A separate written agreement may grant
+additional permissions; public availability alone does not do so.
+
+6. Disclaimer
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT
+PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+MATERIALS OR THEIR USE.

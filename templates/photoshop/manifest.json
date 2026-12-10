@@ -1,0 +1,115 @@
+{
+  "license": "MIT",
+  "provenance": "Original synthetic geometry and text; created in Photoshop 2021 22.4.2 using separately installed Photoshop MCP 1.7.38 MacOSExecutor. No private source PSD, photos, logo or font binaries.",
+  "font_reference": "SourceHanSansSC-Regular (not bundled)",
+  "color_profile": "Photoshop document default, embedded in PSD/PNG when present",
+  "canvas": [
+    2000,
+    2905
+  ],
+  "horizontal": [
+    2000,
+    900
+  ],
+  "square": [
+    2000,
+    2000
+  ],
+  "gap": 5,
+  "checks": [
+    {
+      "variant": "upper",
+      "width": 2000,
+      "height": 2905,
+      "editable_text_layers": 10,
+      "reopened": true,
+      "font_fallback": false
+    },
+    {
+      "variant": "lower",
+      "width": 2000,
+      "height": 2905,
+      "editable_text_layers": 10,
+      "reopened": true,
+      "font_fallback": false
+    }
+  ],
+  "png_optimization": "Re-encoded losslessly with Pillow; decoded mode, dimensions and bytes compared before replacement.",
+  "files": [
+    {
+      "name": "README.txt",
+      "bytes": 659,
+      "sha256": "f06594f805e8d06ce1dddead2b2c74d0780ca6e0645d66482446904732498515"
+    },
+    {
+      "name": "lower.json",
+      "bytes": 510,
+      "sha256": "1aa318fd63b4bd4145a9ee21a20884dcd95f3322456765cd5df5cb1f61348884"
+    },
+    {
+      "name": "lower.jsx",
+      "bytes": 8431,
+      "sha256": "450346efd7078d0f4549b25787fc56ad0d14e87cdaeea878ccbd428070a55d2c"
+    },
+    {
+      "name": "upper.json",
+      "bytes": 510,
+      "sha256": "ca73e79205d7b3ce961fea9d9c855c5d25b3a49d48ab44fb826c010d6f11a707"
+    },
+    {
+      "name": "upper.jsx",
+      "bytes": 8431,
+      "sha256": "587a38c633547e07e9efdc7686ac60f43c643233823e6c2288747abf094c5074"
+    },
+    {
+      "name": "xiumi-cover-lower-horizontal.png",
+      "bytes": 36537,
+      "sha256": "56fa5ded4569d571eb7c31349ed607d11cf91d132c9a5d1e5e8715c4ad31e5a1"
+    },
+    {
+      "name": "xiumi-cover-lower-preview.png",
+      "bytes": 24099,
+      "sha256": "18de6eb24b4581e5353eff5fd2ec2b9358906298c9ccaf0f7b0cc48098ec2810"
+    },
+    {
+      "name": "xiumi-cover-lower-square.png",
+      "bytes": 47467,
+      "sha256": "ed10647687e45b51db4d183dc69223a4a1e0608307eae96e4b7eb9a3d8203c45"
+    },
+    {
+      "name": "xiumi-cover-lower-verification.json",
+      "bytes": 92,
+      "sha256": "9b46ee919645747ec8c6a1e18f02e216e1d13f37142d5bf30f77bfb2d3cba72f"
+    },
+    {
+      "name": "xiumi-cover-lower.psd",
+      "bytes": 1753977,
+      "sha256": "cae457148ed88a05c25a6cd13b908963ec20a39ff2965641947b937169e492f2"
+    },
+    {
+      "name": "xiumi-cover-upper-horizontal.png",
+      "bytes": 36201,
+      "sha256": "4729b00f95c9ae964e9e9a4667084d7d58c111a6cbc6ff30c57476b8e2593815"
+    },
+    {
+      "name": "xiumi-cover-upper-preview.png",
+      "bytes": 23942,
+      "sha256": "6e2b125cc41a9e59b871e42b6cfdb6acc51959e036b8adc1f71f040b50dc423b"
+    },
+    {
+      "name": "xiumi-cover-upper-square.png",
+      "bytes": 47180,
+      "sha256": "d277a757d8fafa335bc7ba1ce424acacfa7b10f98567f73f1537ac803a2d17d6"
+    },
+    {
+      "name": "xiumi-cover-upper-verification.json",
+      "bytes": 92,
+      "sha256": "9b46ee919645747ec8c6a1e18f02e216e1d13f37142d5bf30f77bfb2d3cba72f"
+    },
+    {
+      "name": "xiumi-cover-upper.psd",
+      "bytes": 1753173,
+      "sha256": "bbe7feffcac34b607a18824e422a70023b374a2c2766d797d6b16c2b7752f013"
+    }
+  ]
+}

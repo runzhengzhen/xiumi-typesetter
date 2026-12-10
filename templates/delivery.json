@@ -1,0 +1,19 @@
+{
+  "version": "unverified",
+  "draft_url": "",
+  "local_directory": "",
+  "status": {
+    "generated_locally": false,
+    "uploaded": false,
+    "inserted": false,
+    "saved": false,
+    "reopened": false,
+    "full_mobile_preview": false
+  },
+  "content_checked": false,
+  "people_and_images_checked": false,
+  "style_checked": false,
+  "pending": [],
+  "evidence": [],
+  "published": false
+}
