@@ -20,6 +20,8 @@ def main():
     for folder, dirs, files in os.walk(str(ROOT), followlinks=False):
         dirs[:] = [n for n in dirs if n not in EXCLUDED and not n.endswith('.egg-info')]
         for name in files:
+            if name == '.git':
+                continue  # Administrative pointer in a Git submodule checkout.
             candidates.add((Path(folder) / name).relative_to(ROOT).as_posix())
     result = subprocess.run(['git', 'ls-files', '-z'], cwd=str(ROOT), capture_output=True)
     if result.returncode == 0:

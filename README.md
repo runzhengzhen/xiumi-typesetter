@@ -14,7 +14,7 @@
 
 秀米排版机来自真实公众号排版实践：正文必须完整，模板要保留，图片不能误裁，封面要反复改，点了保存还要重新打开确认。这里把这些方法和通用代码整理为一个可复用项目；个人稿件、照片、聊天、账号和品牌母版留在使用者自己的电脑。
 
-**源码公开可见，当前版本不是开源软件。** 自 v0.2.1 起，主项目采用 [Xiumi Typesetter Source-Visible License 1.0](LICENSE)：可查看代码及保留副本供私人阅读；运行、修改、商用、再分发或提供在线服务须事先取得作者书面授权，非商业用途也不自动获准。可通过 [GitHub Issue](https://github.com/runzhengzhen/xiumi-typesetter/issues) 联系作者询问授权。GitHub 平台本身授予的查看和站内 Fork 权利不受此声明限制。旧 MIT 版本及明确标注的 MIT 组件保留原许可，详见[授权范围](docs/privacy-and-license.md)。
+**允许个人非商业使用；商用、再分发需事先书面授权。** 当前版本中作者持有版权的代码、文档、示例、Photoshop 模板与图片工具统一采用 [个人非商业许可](LICENSE)。可通过 [GitHub Issue](https://github.com/runzhengzhen/xiumi-typesetter/issues) 联系作者，详见[授权说明](docs/privacy-and-license.md)。这是源码可见软件，不是 OSI 开源软件。
 
 ![本地工作台与合成示例](docs/workbench.png)
 
@@ -132,4 +132,4 @@ python scripts/check_public_tree.py
 
 核心测试覆盖内容保留、HTML转义、路径边界、缺图编辑、可搬迁导出、版本恢复、跨窗口防覆盖，以及真实本地HTTP的图片导入、渲染、保存和导出；另有stdio MCP初始化与工具调用、异常恢复及封面CLI拒绝覆盖测试。CI覆盖三个系统和两版Python；浏览器与秀米线上兼容性以实际检查为准，不把本地测试当成线上已保存。欢迎在Issue中提供**脱敏、最小复现**，参见[贡献说明](CONTRIBUTING.md)。
 
-[源码可见许可证](LICENSE)，不属于开源许可证。旧版本、合成示例、历史 Photoshop 模板及可选图片工具的 MIT 授权范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+[个人非商业许可](LICENSE)；第三方依赖和素材说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
